@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment Booking Form</title>
+</head>
+<body>
+    <!-- Here, the patient inputs their name -->
+    <h2><strong>Appointment Booking Form</strong></h2>
+    <form onsubmit="return printSummary();">
+    <label for="pname">Patient Name:</label>
+    <input type="text" id="pname" name="pname" required>
+    <br>
+    
+    <!-- Here, the patient inputs their ID -->
+    <label for="pid">ID#:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="text" id="pid" name="pid"  placeholder="NA for Regular" required>
+    <br><br>
+
+    <!-- Here, the patient chooses from one of the services -->
+    <label for="service">Service:</label>
+    <select name="service" id="service">
+    <option value="Dental Check-up (PHP 850)">Dental Check-up (PHP 850)</option>
+    <option value="Eye Check-up (PHP 900)">Eye Check-up (PHP 900)</option>
+    <option value="Physical Exam (PHP 800)">Physical Exam (PHP 800)</option>
+    </select>
+    <br>
+
+    <!-- Here, the patient decides how many sessions they want -->
+    <label for="sessions">Sessions (Max of 3):</label>
+    <input type="number" id="sessions" name="sessions" min="1" max="3">
+    <br><br>
+
+    <!-- Here, the patient determines what type of customer they are -->
+    <label for="ctype">Customer Type</label>
+    <select name="ctype" id="ctype">
+    <option value="Regular">Regular</option>
+    <option value="PWD/Senior">PWD/Senior</option>
+    </select>
+    <br><br>
+
+    <!-- Submission button -->
+    <input type="submit" value="Book Appointment">
+    <br><br>
+
+    <!-- Summary -->
+    <h2>APPOINTMENT SUMMARY</h2>
+    </form>
+    <p id="summary"></p>
+    <script src="script.js"></script>
+</body>
+</html>
